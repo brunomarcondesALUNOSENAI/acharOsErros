@@ -7,14 +7,25 @@ const contadorDeVisitas = 0
 const mensagemSecreta = 'Jovi é o rei dos cães'
 const anoDoProjeto = 2026
 
-function calcularPetiscos(quantidade: any) {
+function calcularPetiscos(quantidade: number) {
   return quantidade * 2
 }
 
-function registrarPasseio(dados: any) {
+function registrarPasseio(dados: string) {
   return dados
 }
 
 const descricaoTemporaria = 'Texto em revisão'
 
 export const lintChallengeLoaded = true
+
+export const lintChallengeData = {
+  nomeDoCanil,
+  cidadeDeOrigem,
+  contadorDeVisitas,
+  mensagemSecreta,
+  anoDoProjeto,
+  descricaoTemporaria,
+  calcularPetiscos,
+  registrarPasseio,
+}
